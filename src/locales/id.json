@@ -1,0 +1,497 @@
+{
+  "hero": {
+    "greeting": "Hai, Saya",
+    "role": "Software Engineer",
+    "desc": "Mahasiswa Informatika yang membangun solusi digital praktis melalui pengembangan web, IoT, dan sistem cerdas.",
+    "ctaWork": "Lihat Karya Saya",
+    "ctaContact": "Hubungi Saya",
+    "roles": [
+      "Web Developer",
+      "Informatics Student",
+      "IoT Developer",
+      "AI & Machine Learning Enthusiast",
+      "Full-Stack Developer",
+      "Astronomy Enthusiast"
+    ]
+  },
+  "about": {
+    "title": "Tentang Saya",
+    "hello": "Halo! Saya",
+    "bio1": "Saya adalah mahasiswa Informatika Universitas Samudra yang memiliki ketertarikan pada pengembangan aplikasi web, Internet of Things (IoT), dan Artificial Intelligence. Saya terbiasa mengembangkan aplikasi menggunakan teknologi frontend dan backend serta mengintegrasikan perangkat IoT dengan sistem pengolahan data.",
+    "bio2": "Saat ini saya terus mengembangkan kemampuan melalui berbagai proyek akademik, proyek pribadi, dan kegiatan pengabdian masyarakat, dengan ketertarikan khusus di dunia astronomi yang sering jadi inspirasi visual dalam karya-karya saya.",
+    "techTitle": "Berikut beberapa teknologi yang saya gunakan akhir-akhir ini:",
+    "card1Title": "TENTANG_SAYA",
+    "card1P1": "Saya adalah <span class=\"text-cyan\">Mahasiswa Informatika</span> di Universitas Samudra yang sangat tertarik pada <span class=\"text-purple\">Web Development</span>, <span class=\"text-cyan\">Internet of Things (IoT)</span>, dan <span class=\"text-purple\">Artificial Intelligence</span>.",
+    "card1P2": "Saya terus mengasah kemampuan melalui proyek akademik, pribadi, maupun sosial. Saya juga menaruh minat pada <span class=\"text-cyan\">Astronomi</span>, yang sering menjadi inspirasi visual dalam karya-karya saya.",
+    "card2Title": "TECH_STACK",
+    "profTitle": "TINGKAT KEMAHIRAN",
+    "connNodes": "EKOSISTEM & RANAH",
+    "statsData": [
+      {
+        "value": "3+",
+        "label": "Learning & Building"
+      },
+      {
+        "value": "10+",
+        "label": "Total Projects"
+      },
+      {
+        "value": "1+",
+        "label": "Open Source"
+      }
+    ],
+    "skillsData": [
+      {
+        "name": "inner",
+        "size": 360,
+        "duration": "30s",
+        "direction": "normal",
+        "zIndex": 30,
+        "color": "rgba(0, 255, 240, 0.4)",
+        "nodes": [
+          {
+            "id": "vue",
+            "label": "Vue.js",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg",
+            "level": 95,
+            "status": "STRONG",
+            "date": "Sejak 2023",
+            "desc": "Framework frontend utama untuk antarmuka web dinamis.",
+            "connections": [
+              "JavaScript",
+              "HTML/CSS",
+              "Tailwind CSS"
+            ]
+          },
+          {
+            "id": "js",
+            "label": "JavaScript",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg",
+            "level": 92,
+            "status": "STRONG",
+            "date": "Sejak 2022",
+            "desc": "Bahasa inti untuk interaktivitas frontend dan logika backend.",
+            "connections": [
+              "Vue.js",
+              "Node.js",
+              "HTML/CSS"
+            ]
+          },
+          {
+            "id": "tailwind",
+            "label": "Tailwind CSS",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg",
+            "level": 90,
+            "status": "STRONG",
+            "date": "Sejak 2023",
+            "desc": "Framework utility-first untuk pengembangan UI dengan cepat.",
+            "connections": [
+              "Vue.js",
+              "HTML/CSS",
+              "Design"
+            ]
+          },
+          {
+            "id": "htmlcss",
+            "label": "HTML/CSS",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg",
+            "level": 95,
+            "status": "STRONG",
+            "date": "Sejak 2021",
+            "desc": "Dasar markup dan gaya presentasi web.",
+            "connections": [
+              "JavaScript",
+              "Tailwind CSS",
+              "Vue.js"
+            ]
+          },
+          {
+            "id": "git",
+            "label": "Git/GitHub",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg",
+            "level": 88,
+            "status": "STRONG",
+            "date": "Sejak 2022",
+            "desc": "Version control dan kolaborasi tim.",
+            "connections": [
+              "Projects",
+              "Deployment",
+              "Collaboration"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "middle",
+        "size": 560,
+        "duration": "40s",
+        "direction": "reverse",
+        "zIndex": 20,
+        "color": "rgba(160, 32, 240, 0.4)",
+        "nodes": [
+          {
+            "id": "node",
+            "label": "Node.js",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg",
+            "level": 80,
+            "status": "INTERMEDIATE",
+            "date": "Sejak 2023",
+            "desc": "Runtime backend untuk membangun API dan logika server.",
+            "connections": [
+              "Express.js",
+              "JavaScript",
+              "REST API"
+            ]
+          },
+          {
+            "id": "express",
+            "label": "Express.js",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg",
+            "level": 82,
+            "status": "INTERMEDIATE",
+            "date": "Sejak 2023",
+            "desc": "Framework Node.js untuk membuat API yang tangguh.",
+            "connections": [
+              "Node.js",
+              "REST API",
+              "MySQL"
+            ]
+          },
+          {
+            "id": "php",
+            "label": "PHP",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg",
+            "level": 75,
+            "status": "INTERMEDIATE",
+            "date": "Sejak 2022",
+            "desc": "Bahasa scripting server-side untuk berbagai proyek.",
+            "connections": [
+              "MySQL",
+              "Web Development",
+              "Backend"
+            ]
+          },
+          {
+            "id": "mysql",
+            "label": "MySQL",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg",
+            "level": 85,
+            "status": "INTERMEDIATE",
+            "date": "Sejak 2022",
+            "desc": "Sistem manajemen basis data relasional.",
+            "connections": [
+              "Node.js",
+              "PHP",
+              "Data Management"
+            ]
+          },
+          {
+            "id": "python",
+            "label": "Python",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg",
+            "level": 80,
+            "status": "INTERMEDIATE",
+            "date": "Sejak 2023",
+            "desc": "Bahasa multifungsi untuk logika backend, ML, dan otomatisasi.",
+            "connections": [
+              "Machine Learning",
+              "IoT",
+              "Data Processing"
+            ]
+          },
+          {
+            "id": "rest",
+            "label": "REST API",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg",
+            "level": 85,
+            "status": "INTERMEDIATE",
+            "date": "Sejak 2023",
+            "desc": "Desain dan konsumsi layanan RESTful.",
+            "connections": [
+              "Express.js",
+              "Vue.js",
+              "Backend"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "outer",
+        "size": 780,
+        "duration": "50s",
+        "direction": "normal",
+        "zIndex": 10,
+        "color": "rgba(255, 255, 255, 0.3)",
+        "nodes": [
+          {
+            "id": "ts",
+            "label": "TypeScript",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg",
+            "level": 60,
+            "status": "EXPLORING",
+            "date": "Sejak 2024",
+            "desc": "Mempelajari pengetikan statis (static typing) pada JavaScript.",
+            "connections": [
+              "JavaScript",
+              "Vue.js"
+            ]
+          },
+          {
+            "id": "ml",
+            "label": "Machine Learning",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg",
+            "level": 55,
+            "status": "EXPLORING",
+            "date": "Sejak 2023",
+            "desc": "Mempelajari konsep ML dan integrasi model.",
+            "connections": [
+              "Python",
+              "AI",
+              "Fuzzy Logic"
+            ]
+          },
+          {
+            "id": "iot",
+            "label": "IoT",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg",
+            "level": 70,
+            "status": "EXPLORING",
+            "date": "Sejak 2023",
+            "desc": "Menghubungkan perangkat keras dan sensor ke web.",
+            "connections": [
+              "ESP32",
+              "Node.js",
+              "Sensors"
+            ]
+          },
+          {
+            "id": "fuzzy",
+            "label": "Fuzzy Logic",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg",
+            "level": 65,
+            "status": "EXPLORING",
+            "date": "Sejak 2023",
+            "desc": "Penerapan logika fuzzy pada sistem pengambilan keputusan.",
+            "connections": [
+              "IoT",
+              "Python",
+              "Data"
+            ]
+          },
+          {
+            "id": "bigdata",
+            "label": "Big Data",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apache/apache-original.svg",
+            "level": 50,
+            "status": "EXPLORING",
+            "date": "Sejak 2024",
+            "desc": "Memahami konsep pengolahan data berskala besar.",
+            "connections": [
+              "Database",
+              "Analytics",
+              "Python"
+            ]
+          }
+        ]
+      }
+    ],
+    "systemIdentity": "IDENTITAS_SISTEM",
+    "coreMetrics": "STATISTIK"
+  },
+  "projects": {
+    "title": "PROYEK UNGGULAN",
+    "featured": "Proyek Pilihan",
+    "viewSource": "Kode Sumber",
+    "viewLive": "Kunjungi Situs",
+    "statusInProgress": "Sedang Berjalan / Riset",
+    "statusCompleted": "Selesai",
+    "statusLive": "Live",
+    "projectsData": [
+      {
+        "id": 1,
+        "title": "Sistem Informasi Profil Gampong Rambong Lop",
+        "description": "Website profil dan sistem informasi digital Gampong Rambong Lop yang menyediakan informasi mengenai profil desa, potensi, kegiatan, dokumentasi, dan informasi masyarakat.",
+        "year": "2026",
+        "github": null,
+        "live": "https://rambonglop.web.id/",
+        "category": "Web",
+        "tags": [
+          "Vue.js",
+          "Tailwind CSS",
+          "Node.js",
+          "Express.js"
+        ],
+        "accent": "#00fff0",
+        "image": "/projects/rambonglop.png",
+        "status": "Live",
+        "statusCode": "live"
+      },
+      {
+        "id": 2,
+        "title": "Sistem Kelayakan Observasi Berbasis IoT",
+        "description": "Sistem IoT untuk mengukur kondisi langit menggunakan sensor TSL2591 dan MLX90614, kemudian mengolah data sensor menggunakan fuzzy logic untuk menghasilkan skor kelayakan observasi secara real-time.",
+        "year": "2024",
+        "github": null,
+        "live": null,
+        "category": "IoT & AI",
+        "tags": [
+          "ESP32",
+          "TSL2591",
+          "MLX90614",
+          "Node.js",
+          "MySQL",
+          "Fuzzy Logic",
+          "Vue.js"
+        ],
+        "accent": "#a78bfa",
+        "image": "/projects/iot.png",
+        "status": "In Progress / Research",
+        "statusCode": "in-progress"
+      },
+      {
+        "id": 3,
+        "title": "SaaS Manajemen Travel & Umrah (SathuPro)",
+        "description": "Platform SaaS komprehensif yang dirancang untuk mengelola operasional agen Travel & Umroh, mencakup manajemen data jemaah, penjadwalan, pemesanan paket, dan pelacakan keuangan.",
+        "year": "2025",
+        "github": null,
+        "live": null,
+        "category": "Web",
+        "tags": [
+          "Vue.js",
+          "Express.js",
+          "REST API"
+        ],
+        "accent": "#34d399",
+        "image": "/projects/sathuapp.png",
+        "status": "Completed",
+        "statusCode": "completed"
+      },
+      {
+        "id": 4,
+        "title": "Sistem Manajemen BaitulMal Kabupaten Aceh Tengah",
+        "description": "Sistem manajemen digital yang dikembangkan untuk BaitulMal Aceh Tengah guna mempermudah administrasi Zakat, Infaq, dan Sadaqah, serta meningkatkan transparansi dan efisiensi pelaporan.",
+        "year": "2025",
+        "github": null,
+        "live": null,
+        "category": "Web",
+        "tags": [
+          "Vue.js",
+          "Express.js",
+          "REST API"
+        ],
+        "accent": "#fb923c",
+        "image": "/projects/baitulmal.png",
+        "status": "Completed",
+        "statusCode": "completed"
+      },
+      {
+        "id": 5,
+        "title": "Sistem Manajemen Piket Pegawai",
+        "description": "Sistem manajemen penjadwalan dan data staf untuk instalasi IT medis, dilengkapi dengan arsitektur database terstruktur dan fitur report generation untuk cetak langsung ke format PDF.",
+        "year": "2024",
+        "github": null,
+        "live": null,
+        "category": "Web",
+        "tags": [
+          "Vue.js",
+          "Tailwind CSS",
+          "Node.js",
+          "Express.js"
+        ],
+        "accent": "#f472b6",
+        "image": "/projects/simrs.png",
+        "status": "Completed",
+        "statusCode": "completed"
+      },
+      {
+        "id": 6,
+        "title": "Personal Portfolio",
+        "description": "Website portofolio pribadi dwi-bahasa yang dinamis, dilengkapi dengan elemen 3D interaktif, estetika mode gelap, dan animasi yang mulus untuk memamerkan proyek serta pengalaman.",
+        "year": "2026",
+        "github": "https://github.com/AbdillahRizkyyy",
+        "live": null,
+        "category": "Web",
+        "tags": [
+          "Vue.js",
+          "Tailwind CSS",
+          "Animations",
+          "i18n"
+        ],
+        "accent": "#38bdf8",
+        "image": "/projects/portofolio.png",
+        "status": "Live",
+        "statusCode": "live"
+      }
+    ]
+  },
+  "experience": {
+    "title": "PENGALAMAN & PENDIDIKAN",
+    "workTab": "Pengalaman Kerja",
+    "eduTab": "Pendidikan",
+    "present": "Sekarang",
+    "experienceData": [
+      {
+        "id": 1,
+        "type": "education",
+        "role": "S1 Informatika",
+        "company": "Universitas Samudra",
+        "date": "2023 - Sekarang",
+        "description": "Mempelajari pengembangan perangkat lunak, basis data, kecerdasan buatan, machine learning, rekayasa perangkat lunak, serta pengembangan aplikasi berbasis web dan IoT.",
+        "tech": [
+          "Informatika",
+          "Ilmu Komputer",
+          "Pengembangan"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "work",
+        "role": "Web Developer / KKN Project",
+        "company": "KKN Universitas Samudra - Gampong Rambong Lop",
+        "date": "2026",
+        "description": "Mengembangkan website profil gampong sebagai bagian dari digitalisasi informasi desa, serta membantu dokumentasi dan pengelolaan informasi kegiatan masyarakat.",
+        "tech": [
+          "Vue.js",
+          "Node.js",
+          "Tailwind CSS"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "work",
+        "role": "Kerja Praktik",
+        "company": "RSUP H. Adam Malik",
+        "date": "2026",
+        "description": "Mengembangkan dan mengelola aplikasi berbasis web menggunakan PHP/Yii Framework, melakukan pengolahan data melalui sistem CRUD, serta mengintegrasikan kebutuhan pelaporan menggunakan JasperReports.",
+        "tech": [
+          "PHP",
+          "Yii Framework",
+          "JasperReports",
+          "CRUD"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "work",
+        "role": "Freelance Developer",
+        "company": "Proyek Mandiri",
+        "date": "2025",
+        "description": "Membangun solusi full-stack termasuk SathuPro (Travel & Umrah SaaS) dan Sistem Manajemen BaitulMal menggunakan REST API berbasis Vue.js dan Express.js.",
+        "tech": [
+          "Vue.js",
+          "Express.js",
+          "REST API",
+          "Freelance"
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "title": "SELANJUTNYA?",
+    "subtitle": "Hubungi Saya",
+    "desc": "Saya sedang membuka peluang baru. Jika ada pertanyaan, ide proyek, atau sekadar ingin menyapa, kotak masuk saya selalu terbuka. Saya akan berusaha sebaik mungkin untuk membalasnya!",
+    "cta": "Sapa Saya",
+    "termStatus": "SIAP BEKERJA",
+    "termBase": "MEDAN, ID"
+  }
+}

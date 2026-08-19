@@ -1,0 +1,497 @@
+{
+  "hero": {
+    "greeting": "Hi, I'm",
+    "role": "Software Engineer",
+    "desc": "Informatics student who builds practical digital solutions through web development, IoT, and intelligent systems.",
+    "ctaWork": "View My Work",
+    "ctaContact": "Contact Me",
+    "roles": [
+      "Web Developer",
+      "Informatics Student",
+      "IoT Developer",
+      "AI & Machine Learning Enthusiast",
+      "Full-Stack Developer",
+      "Astronomy Enthusiast"
+    ]
+  },
+  "about": {
+    "title": "About Me",
+    "hello": "Hello! I'm",
+    "bio1": "I am an Informatics student at Universitas Samudra with a strong interest in web application development, Internet of Things (IoT), and Artificial Intelligence. I am experienced in developing applications using frontend and backend technologies as well as integrating IoT devices with data processing systems.",
+    "bio2": "I am continuously improving my skills through academic projects, personal projects, and community service activities, with a special interest in astronomy which often serves as visual inspiration for my work.",
+    "techTitle": "Here are a few technologies I've been working with recently:",
+    "card1Title": "ABOUT_ME",
+    "card1P1": "I am an <span class=\"text-cyan\">Informatics Student</span> at Universitas Samudra with a strong interest in <span class=\"text-purple\">Web Development</span>, <span class=\"text-cyan\">Internet of Things (IoT)</span>, and <span class=\"text-purple\">Artificial Intelligence</span>.",
+    "card1P2": "I continuously improve my skills through academic, personal, and community projects. I also have a special interest in <span class=\"text-cyan\">Astronomy</span>, which often inspires the visuals in my work.",
+    "card2Title": "TECH_STACK",
+    "profTitle": "PROFICIENCY",
+    "connNodes": "ECOSYSTEM & DOMAINS",
+    "statsData": [
+      {
+        "value": "3+",
+        "label": "Learning & Building"
+      },
+      {
+        "value": "10+",
+        "label": "Total Projects"
+      },
+      {
+        "value": "1+",
+        "label": "Open Source"
+      }
+    ],
+    "skillsData": [
+      {
+        "name": "inner",
+        "size": 360,
+        "duration": "30s",
+        "direction": "normal",
+        "zIndex": 30,
+        "color": "rgba(0, 255, 240, 0.4)",
+        "nodes": [
+          {
+            "id": "vue",
+            "label": "Vue.js",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg",
+            "level": 95,
+            "status": "STRONG",
+            "date": "Since 2023",
+            "desc": "Primary frontend framework used for dynamic web interfaces.",
+            "connections": [
+              "JavaScript",
+              "HTML/CSS",
+              "Tailwind CSS"
+            ]
+          },
+          {
+            "id": "js",
+            "label": "JavaScript",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg",
+            "level": 92,
+            "status": "STRONG",
+            "date": "Since 2022",
+            "desc": "Core language for frontend interactivity and backend logic.",
+            "connections": [
+              "Vue.js",
+              "Node.js",
+              "HTML/CSS"
+            ]
+          },
+          {
+            "id": "tailwind",
+            "label": "Tailwind CSS",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg",
+            "level": 90,
+            "status": "STRONG",
+            "date": "Since 2023",
+            "desc": "Utility-first framework for rapid UI development.",
+            "connections": [
+              "Vue.js",
+              "HTML/CSS",
+              "Design"
+            ]
+          },
+          {
+            "id": "htmlcss",
+            "label": "HTML/CSS",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg",
+            "level": 95,
+            "status": "STRONG",
+            "date": "Since 2021",
+            "desc": "Foundational web markup and styling.",
+            "connections": [
+              "JavaScript",
+              "Tailwind CSS",
+              "Vue.js"
+            ]
+          },
+          {
+            "id": "git",
+            "label": "Git/GitHub",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg",
+            "level": 88,
+            "status": "STRONG",
+            "date": "Since 2022",
+            "desc": "Version control and collaboration.",
+            "connections": [
+              "Projects",
+              "Deployment",
+              "Collaboration"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "middle",
+        "size": 560,
+        "duration": "40s",
+        "direction": "reverse",
+        "zIndex": 20,
+        "color": "rgba(160, 32, 240, 0.4)",
+        "nodes": [
+          {
+            "id": "node",
+            "label": "Node.js",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg",
+            "level": 80,
+            "status": "INTERMEDIATE",
+            "date": "Since 2023",
+            "desc": "Backend runtime for building APIs and server-side logic.",
+            "connections": [
+              "Express.js",
+              "JavaScript",
+              "REST API"
+            ]
+          },
+          {
+            "id": "express",
+            "label": "Express.js",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg",
+            "level": 82,
+            "status": "INTERMEDIATE",
+            "date": "Since 2023",
+            "desc": "Web framework for Node.js used for building robust APIs.",
+            "connections": [
+              "Node.js",
+              "REST API",
+              "MySQL"
+            ]
+          },
+          {
+            "id": "php",
+            "label": "PHP",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg",
+            "level": 75,
+            "status": "INTERMEDIATE",
+            "date": "Since 2022",
+            "desc": "Server-side scripting language used in various projects.",
+            "connections": [
+              "MySQL",
+              "Web Development",
+              "Backend"
+            ]
+          },
+          {
+            "id": "mysql",
+            "label": "MySQL",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg",
+            "level": 85,
+            "status": "INTERMEDIATE",
+            "date": "Since 2022",
+            "desc": "Relational database management system.",
+            "connections": [
+              "Node.js",
+              "PHP",
+              "Data Management"
+            ]
+          },
+          {
+            "id": "python",
+            "label": "Python",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg",
+            "level": 80,
+            "status": "INTERMEDIATE",
+            "date": "Since 2023",
+            "desc": "Versatile language for backend logic, ML, and automation.",
+            "connections": [
+              "Machine Learning",
+              "IoT",
+              "Data Processing"
+            ]
+          },
+          {
+            "id": "rest",
+            "label": "REST API",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg",
+            "level": 85,
+            "status": "INTERMEDIATE",
+            "date": "Since 2023",
+            "desc": "Designing and consuming RESTful services.",
+            "connections": [
+              "Express.js",
+              "Vue.js",
+              "Backend"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "outer",
+        "size": 780,
+        "duration": "50s",
+        "direction": "normal",
+        "zIndex": 10,
+        "color": "rgba(255, 255, 255, 0.3)",
+        "nodes": [
+          {
+            "id": "ts",
+            "label": "TypeScript",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg",
+            "level": 60,
+            "status": "EXPLORING",
+            "date": "Since 2024",
+            "desc": "Exploring static typing for JavaScript.",
+            "connections": [
+              "JavaScript",
+              "Vue.js"
+            ]
+          },
+          {
+            "id": "ml",
+            "label": "Machine Learning",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg",
+            "level": 55,
+            "status": "EXPLORING",
+            "date": "Since 2023",
+            "desc": "Learning ML concepts and integrating models.",
+            "connections": [
+              "Python",
+              "AI",
+              "Fuzzy Logic"
+            ]
+          },
+          {
+            "id": "iot",
+            "label": "IoT",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg",
+            "level": 70,
+            "status": "EXPLORING",
+            "date": "Since 2023",
+            "desc": "Connecting hardware and sensors to the web.",
+            "connections": [
+              "ESP32",
+              "Node.js",
+              "Sensors"
+            ]
+          },
+          {
+            "id": "fuzzy",
+            "label": "Fuzzy Logic",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg",
+            "level": 65,
+            "status": "EXPLORING",
+            "date": "Since 2023",
+            "desc": "Applying fuzzy logic in decision-making systems.",
+            "connections": [
+              "IoT",
+              "Python",
+              "Data"
+            ]
+          },
+          {
+            "id": "bigdata",
+            "label": "Big Data",
+            "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apache/apache-original.svg",
+            "level": 50,
+            "status": "EXPLORING",
+            "date": "Since 2024",
+            "desc": "Understanding large scale data processing concepts.",
+            "connections": [
+              "Database",
+              "Analytics",
+              "Python"
+            ]
+          }
+        ]
+      }
+    ],
+    "systemIdentity": "SYSTEM_IDENTITY",
+    "coreMetrics": "STATISTICS"
+  },
+  "projects": {
+    "title": "FEATURED PROJECTS",
+    "featured": "Featured Project",
+    "viewSource": "View Source",
+    "viewLive": "Visit Site",
+    "statusInProgress": "In Progress / Research",
+    "statusCompleted": "Completed",
+    "statusLive": "Live",
+    "projectsData": [
+      {
+        "id": 1,
+        "title": "Gampong Rambong Lop Digital Profile",
+        "description": "Digital profile and information system for Gampong Rambong Lop providing insights on village profiles, potentials, activities, documentation, and community information.",
+        "year": "2026",
+        "github": null,
+        "live": "https://rambonglop.web.id/",
+        "category": "Web",
+        "tags": [
+          "Vue.js",
+          "Tailwind CSS",
+          "Node.js",
+          "Express.js"
+        ],
+        "accent": "#00fff0",
+        "image": "/projects/rambonglop.png",
+        "status": "Live",
+        "statusCode": "live"
+      },
+      {
+        "id": 2,
+        "title": "IoT-Based Observation Feasibility System",
+        "description": "An IoT system to measure sky conditions using TSL2591 and MLX90614 sensors, processing sensor data using fuzzy logic to generate a real-time observation feasibility score.",
+        "year": "2024",
+        "github": null,
+        "live": null,
+        "category": "IoT & AI",
+        "tags": [
+          "ESP32",
+          "TSL2591",
+          "MLX90614",
+          "Node.js",
+          "MySQL",
+          "Fuzzy Logic",
+          "Vue.js"
+        ],
+        "accent": "#a78bfa",
+        "image": "/projects/iot.png",
+        "status": "In Progress / Research",
+        "statusCode": "in-progress"
+      },
+      {
+        "id": 3,
+        "title": "SathuPro Travel & Umrah Management SaaS",
+        "description": "A comprehensive SaaS platform designed to manage Travel & Umrah agency operations, including pilgrim data management, scheduling, package booking, and financial tracking.",
+        "year": "2025",
+        "github": null,
+        "live": null,
+        "category": "Web",
+        "tags": [
+          "Vue.js",
+          "Express.js",
+          "REST API"
+        ],
+        "accent": "#34d399",
+        "image": "/projects/sathuapp.png",
+        "status": "Completed",
+        "statusCode": "completed"
+      },
+      {
+        "id": 4,
+        "title": "BaitulMal Central Aceh Management System",
+        "description": "A digital management system developed for BaitulMal Aceh Tengah to streamline the administration of Zakat, Infaq, and Sadaqah, improving transparency and reporting efficiency.",
+        "year": "2025",
+        "github": null,
+        "live": null,
+        "category": "Web",
+        "tags": [
+          "Vue.js",
+          "Express.js",
+          "REST API"
+        ],
+        "accent": "#fb923c",
+        "image": "/projects/baitulmal.png",
+        "status": "Completed",
+        "statusCode": "completed"
+      },
+      {
+        "id": 5,
+        "title": "Medical IT Staff Scheduling System",
+        "description": "A scheduling and staff data management system for medical IT installations, equipped with a structured database architecture and report generation features for direct PDF printing.",
+        "year": "2024",
+        "github": null,
+        "live": null,
+        "category": "Web",
+        "tags": [
+          "Vue.js",
+          "Tailwind CSS",
+          "Node.js",
+          "Express.js"
+        ],
+        "accent": "#f472b6",
+        "image": "/projects/simrs.png",
+        "status": "Completed",
+        "statusCode": "completed"
+      },
+      {
+        "id": 6,
+        "title": "Personal Portfolio",
+        "description": "A dynamic, bilingual personal portfolio website featuring interactive 3D elements, dark mode aesthetics, and smooth animations to showcase projects and experiences.",
+        "year": "2026",
+        "github": "https://github.com/AbdillahRizkyyy",
+        "live": null,
+        "category": "Web",
+        "tags": [
+          "Vue.js",
+          "Tailwind CSS",
+          "Animations",
+          "i18n"
+        ],
+        "accent": "#38bdf8",
+        "image": "/projects/portofolio.png",
+        "status": "Live",
+        "statusCode": "live"
+      }
+    ]
+  },
+  "experience": {
+    "title": "EXPERIENCE & EDUCATION",
+    "workTab": "Work Experience",
+    "eduTab": "Education",
+    "present": "Present",
+    "experienceData": [
+      {
+        "id": 1,
+        "type": "education",
+        "role": "Student",
+        "company": "Samudra University",
+        "date": "2023 - Present",
+        "description": "Studying software development, databases, artificial intelligence, machine learning, software engineering, and web & IoT application development.",
+        "tech": [
+          "Informatics",
+          "Computer Science",
+          "Development"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "work",
+        "role": "Community Service (KKN) IT Lead",
+        "company": "Samudra University",
+        "date": "2026",
+        "description": "Developed a village profile website as part of village information digitalization, assisting in documentation and community activity information management.",
+        "tech": [
+          "Vue.js",
+          "Node.js",
+          "Tailwind CSS"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "work",
+        "role": "IT Support & Web Development Intern",
+        "company": "RSUP H. Adam Malik",
+        "date": "2026",
+        "description": "Developed and managed a web-based application using PHP/Yii Framework, handling data processing through CRUD systems, and integrating reporting needs using JasperReports.",
+        "tech": [
+          "PHP",
+          "Yii Framework",
+          "JasperReports",
+          "CRUD"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "work",
+        "role": "Freelance Web Developer",
+        "company": "Independent Projects",
+        "date": "2025",
+        "description": "Built full-stack solutions including SathuPro (Travel & Umrah SaaS) and BaitulMal Management System using Vue.js and Express.js REST APIs.",
+        "tech": [
+          "Vue.js",
+          "Express.js",
+          "REST API",
+          "Freelance"
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "title": "WHAT'S NEXT?",
+    "subtitle": "Get In Touch",
+    "desc": "I'm currently open to new opportunities. Whether you have a question, a project idea, or just want to say hi, my inbox is always open. I'll try my best to get back to you!",
+    "cta": "Say Hello",
+    "termStatus": "OPEN TO WORK",
+    "termBase": "MEDAN, ID"
+  }
+}
