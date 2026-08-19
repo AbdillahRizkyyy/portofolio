@@ -49,19 +49,30 @@ const handleMouseMove = (e) => {
   }
 }
 
+let touchTimer = null
+
 const handleMouseEnter = (index) => {
   hoveredIndex.value = index
   isVisible.value = true
 }
 
 const handleMouseLeave = () => {
+  if (touchTimer) clearTimeout(touchTimer)
   hoveredIndex.value = null
   isVisible.value = false
 }
 
 const handleTouchStart = (index) => {
-  hoveredIndex.value = index
-  isVisible.value = true
+  if (window.innerWidth <= 768) {
+    touchTimer = setTimeout(() => {
+      hoveredIndex.value = index
+      isVisible.value = true
+    }, 350)
+  }
+}
+
+const handleTouchMove = () => {
+  if (touchTimer) clearTimeout(touchTimer)
 }
 
 const handleContextMenu = (e) => {
@@ -112,7 +123,8 @@ const handleContextMenu = (e) => {
           :style="{ '--accent': project.accent }"
           @mouseenter="handleMouseEnter(index)"
           @mouseleave="handleMouseLeave"
-          @touchstart="handleTouchStart(index)"
+          @touchstart.passive="handleTouchStart(index)"
+          @touchmove.passive="handleTouchMove"
           @touchend="handleMouseLeave"
           @touchcancel="handleMouseLeave"
           @contextmenu="handleContextMenu"
@@ -464,6 +476,11 @@ const handleContextMenu = (e) => {
   .image-wrapper {
     width: 90vw;
     max-width: 320px;
+  }
+  
+  .project-card {
+    -webkit-user-select: none;
+    user-select: none;
   }
 }
 </style>
