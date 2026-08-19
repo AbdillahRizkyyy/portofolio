@@ -408,8 +408,8 @@
         "title": "Personal Portfolio",
         "description": "A dynamic, bilingual personal portfolio website featuring interactive 3D elements, dark mode aesthetics, and smooth animations to showcase projects and experiences.",
         "year": "2026",
-        "github": "https://github.com/AbdillahRizkyyy",
-        "live": null,
+        "github": "https://github.com/AbdillahRizkyyy/portofolio",
+        "live": "https://hey-eiji.vercel.app/",
         "category": "Web",
         "tags": [
           "Vue.js",

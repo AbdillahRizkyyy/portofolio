@@ -58,6 +58,17 @@ const handleMouseLeave = () => {
   hoveredIndex.value = null
   isVisible.value = false
 }
+
+const handleTouchStart = (index) => {
+  hoveredIndex.value = index
+  isVisible.value = true
+}
+
+const handleContextMenu = (e) => {
+  if (window.innerWidth <= 768) {
+    e.preventDefault()
+  }
+}
 </script>
 
 <template>
@@ -73,7 +84,9 @@ const handleMouseLeave = () => {
       <div 
         class="floating-preview"
         :style="{
-          transform: `translate3d(${smoothPosition.x + 20}px, ${smoothPosition.y - 120}px, 0) scale(${isVisible ? 1 : 0.8})`,
+          '--mouse-x': `${smoothPosition.x + 20}px`,
+          '--mouse-y': `${smoothPosition.y - 120}px`,
+          '--scale': isVisible ? 1 : 0.8,
           opacity: isVisible ? 1 : 0
         }"
       >
@@ -99,6 +112,10 @@ const handleMouseLeave = () => {
           :style="{ '--accent': project.accent }"
           @mouseenter="handleMouseEnter(index)"
           @mouseleave="handleMouseLeave"
+          @touchstart="handleTouchStart(index)"
+          @touchend="handleMouseLeave"
+          @touchcancel="handleMouseLeave"
+          @contextmenu="handleContextMenu"
         >
           <div class="card-inner">
             
@@ -131,9 +148,12 @@ const handleMouseLeave = () => {
             <!-- Card Body: Title & Description -->
             <div class="card-body">
               <h3 class="project-title">
-                <a :href="project.live || project.github || '#'" target="_blank" rel="noopener" class="title-link">
+                <a v-if="project.live || project.github" :href="project.live || project.github" target="_blank" rel="noopener" class="title-link">
                   {{ project.title }}
                 </a>
+                <span v-else>
+                  {{ project.title }}
+                </span>
               </h3>
               <p class="project-desc">
                 {{ project.description }}
@@ -201,11 +221,12 @@ const handleMouseLeave = () => {
   position: fixed;
   left: 0;
   top: 0;
-  z-index: 50;
+  z-index: 100;
   border-radius: 12px;
   overflow: hidden;
   box-shadow: 0 30px 60px -15px rgba(0, 0, 0, 0.7);
   pointer-events: none;
+  transform: translate3d(var(--mouse-x, 0), var(--mouse-y, 0), 0) scale(var(--scale, 0.8));
   transition: opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1), transform 0.1s linear;
   will-change: transform, opacity;
 }
@@ -434,7 +455,15 @@ const handleMouseLeave = () => {
 
 @media (max-width: 768px) {
   .floating-preview {
-    display: none;
+    left: 50%;
+    top: 50%;
+    transform: translate3d(-50%, -50%, 0) scale(var(--scale, 0.8));
+    transition: opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1), transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  
+  .image-wrapper {
+    width: 90vw;
+    max-width: 320px;
   }
 }
 </style>
