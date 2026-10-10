@@ -156,7 +156,7 @@ This project is open source and available under the MIT License. Feel free to us
 - **Portfolio**: [hey-eiji.vercel.com](https://hey-eiji.vercel.com)
 - **GitHub**: [@AbdillahRizkyyy](https://github.com/AbdillahRizkyyy)
 - **LinkedIn**: [in/abdillah-rizky](https://linkedin.com/in/abdillah-rizky-97061726a)
-- **Instagram**: [@deepeasydevsquad](https://instagram.com/deepeasydevsquad)
+- **Instagram**: [@arrzkramadhan](https://instagram.com/arrzkramadhan)
 
 ---
 
