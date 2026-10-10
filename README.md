@@ -153,7 +153,7 @@ This project is open source and available under the MIT License. Feel free to us
 
 ### 🔗 Connect With Me
 
-- **Portfolio**: [hey-eiji.vercel.com](https://hey-eiji.vercel.com)
+- **Portfolio**: [hey-eiji.vercel.app](https://hey-eiji.vercel.app)
 - **GitHub**: [@AbdillahRizkyyy](https://github.com/AbdillahRizkyyy)
 - **LinkedIn**: [in/abdillah-rizky](https://linkedin.com/in/abdillah-rizky-97061726a)
 - **Instagram**: [@arrzkramadhan](https://instagram.com/arrzkramadhan)
