@@ -11,7 +11,7 @@
 
   <br />
   
-  **[🌐 Live Demo](https://hey-eiji.vercel.com) • [📧 Contact Me](#-author) • [⭐ Star the repo!]()**
+  **[🌐 Live Demo](https://hey-eiji.vercel.app) • [📧 Contact Me](#-author) • [⭐ Star the repo!]()**
 </div>
 
 ---
@@ -125,7 +125,7 @@ Other      ██░░░░░░░░░░░░░░░░░░░░░
 
 ## 🌐 Visit My Portfolio
 
-👉 **[hey-eiji.vercel.com](https://hey-eiji.vercel.com)**
+👉 **[hey-eiji.vercel.com](https://hey-eiji.vercel.app)**
 
 Explore my work, read about my projects, and learn more about my development journey!
 
